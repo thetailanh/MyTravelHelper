@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Hugging Face local model caches (never commit or submit downloaded models)
+.cache/
+huggingface_cache/
+*.bin
+*.safetensors
+
+# OS files
+.DS_Store
